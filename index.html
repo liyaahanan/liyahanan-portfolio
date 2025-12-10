@@ -25,34 +25,27 @@
     .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(160deg,#fff,#f6f2ef);display:flex;align-items:center;justify-content:center;border:2px solid var(--accent);color:var(--accent);font-weight:700}
     .brand h1{margin:0;font-size:18px}
     nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
-
     .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-top:28px}
     .hero h2{margin:0;font-size:34px}
     .hero p{color:var(--muted);margin-top:10px}
     .cta{margin-top:18px}
     .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;background:var(--accent);color:#fff;font-weight:600}
     .outline{display:inline-block;padding:10px 16px;border-radius:10px;border:2px solid var(--accent);color:var(--accent);text-decoration:none;margin-left:10px}
-
     .card{background:#fff;border-radius:14px;padding:18px;border:1px solid #eee;box-shadow:0 6px 18px rgba(0,0,0,0.03)}
     .about, .projects, .contact{margin-top:28px}
-
     .meta{color:var(--muted);font-size:14px}
-
     .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:12px}
     .project{padding:14px;border-radius:10px;border:1px dashed #eee}
     .project h3{margin:0;font-size:16px}
     .project p{margin:8px 0;color:var(--muted);font-size:14px}
-
     footer{margin-top:40px;padding:18px 0;border-top:1px solid #f0efe9;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
-
-    /* responsive */
     @media (max-width:880px){
       .hero{grid-template-columns:1fr;}
       .brand h1{font-size:16px}
     }
-
-    /* small helper */
     .muted{color:var(--muted)}
+    a.project-link{color:inherit;text-decoration:none}
+    a.project-link:hover{text-decoration:underline}
   </style>
 </head>
 <body>
@@ -86,7 +79,7 @@
 
           <div class="about card" style="margin-top:18px">
             <h3>About</h3>
-            <p class="muted">I’m an IT student studying at RNU University in Latvia. I enjoy learning full‑stack development, solving problems with code, and turning ideas into working prototypes. (This paragraph was added as a friendly placeholder — replace it with your own two-sentence bio.)</p>
+            <p class="muted">I’m Liya Hanan, an IT student at RNU University in Latvia with a growing interest in web development and programming. I enjoy learning how things work and turning ideas into simple, functional projects using Python, HTML, and CSS. I like working on practical tasks, building small websites, and exploring how technology can solve real problems.</p>
           </div>
         </div>
 
@@ -95,7 +88,7 @@
             <strong>Contact</strong>
             <div class="meta" style="margin-top:8px;">Email: <a href="mailto:liyahanantn@gmail.com">liyahanantn@gmail.com</a></div>
             <div class="meta">Phone: <a href="tel:+371200000">+371 200000</a></div>
-            <div class="meta">GitHub: <a href="https://github.com/your-github-username" target="_blank">github.com/your-github-username</a></div>
+            <div class="meta">GitHub: <a href="https://github.com/liyaahanan" target="_blank">github.com/liyaahanan</a></div>
           </div>
 
           <div class="card">
@@ -109,32 +102,28 @@
       <section id="projects" class="projects">
         <h3>Selected projects</h3>
         <div class="projects-grid">
+
           <article class="project card">
-            <h3>Project One — Course Prototype</h3>
-            <p class="muted">A short description of a course project: problem solved, technologies used (e.g., HTML/CSS/JS, Python), and your role.</p>
+            <h3><a class="project-link" href="https://docs.google.com/presentation/d/1mj4EG9pNC197IU25eipaikvuIazAeUHfY04Ls9O5TuQ/edit?usp=drivesdk" target="_blank">Project One — Course Prototype</a></h3>
+            <p class="muted">A presentation of a course project.</p>
             <p class="meta">Tags: University · Prototype</p>
           </article>
 
           <article class="project card">
-            <h3>Project Two — Web App</h3>
-            <p class="muted">Short description. Link to GitHub or live demo in the project details when available.</p>
-            <p class="meta">Tags: JavaScript · UX</p>
+            <h3><a class="project-link" href="https://liyahanann.vercel.app/" target="_blank">Project Two — Web App</a></h3>
+            <p class="muted">A web application deployed online.</p>
+            <p class="meta">Tags: Web · Demo</p>
           </article>
 
-          <article class="project card">
-            <h3>Project Three — Research / Tool</h3>
-            <p class="muted">Short description. Mention what you learned and any outcome (report, presentation, code).</p>
-            <p class="meta">Tags: Data · Analysis</p>
-          </article>
         </div>
       </section>
 
       <section id="about" class="about">
         <h3>About — longer</h3>
         <div class="card" style="margin-top:12px">
-          <p class="muted">I’m Liya Hanan, an IT student at RNU University in Latvia. I’m currently learning software development, web technologies, and data analysis. I’ve worked on coursework and small team projects building web interfaces and backend scripts. For this portfolio, replace this text with a 2–3 paragraph bio that highlights your skills, tools you know (e.g., JavaScript, Python, Git), and what you’re looking to achieve (internship, final-year project, collaboration).</p>
-          <p class="muted">Want a downloadable CV? Save a file named <code>resume.pdf</code> next to this HTML file and the "Download CV" button below will work.</p>
-          <div style="margin-top:14px"><a class="outline" href="resume.pdf" download>Download CV (placeholder)</a></div>
+          <p class="muted">I’m Liya Hanan, an IT student at RNU University in Latvia. I’m currently learning software development, web technologies, and data analysis. I’ve worked on coursework and small team projects building web interfaces and backend scripts.</p>
+
+          <div style="margin-top:14px"><a class="outline" href="https://drive.google.com/file/d/1HTEHIpzzcjDfcnOUvY74LbOk5XDKkrCW/view?usp=drivesdk" target="_blank">Download CV</a></div>
         </div>
       </section>
 
@@ -143,7 +132,7 @@
         <div class="card" style="margin-top:12px">
           <p class="muted">Email me: <a href="mailto:liyahanantn@gmail.com">liyahanantn@gmail.com</a></p>
           <p class="muted">Phone: <a href="tel:+371200000">+371 200000</a></p>
-          <p class="muted">GitHub: <a href="https://github.com/your-github-username" target="_blank">your-github-username</a></p>
+          <p class="muted">GitHub: <a href="https://github.com/liyaahanan" target="_blank">liyaahanan</a></p>
 
           <hr style="margin:12px 0;border:none;border-top:1px solid #f0efe9" />
 
@@ -165,7 +154,7 @@
     </main>
 
     <footer>
-      <div class="muted">© " + "Liya Hanan — RNU University" + "</div>
+      <div class="muted">© Liya Hanan — RNU University</div>
       <div class="muted">Built for a university project • Colors: white & brown</div>
     </footer>
   </div>
